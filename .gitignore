@@ -1,0 +1,5 @@
+# Local data is not tracked by Git
+/data/
+
+# Keep empty directories (optional)
+!/data/**/.gitkeep
